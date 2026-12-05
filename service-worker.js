@@ -1,4 +1,4 @@
-const CACHE_NAME='aguirre-v11-pwa-shell-v12-192-readable-fix3';
+const CACHE_NAME='aguirre-v11-pwa-shell-v12-194-dialogs-v1';
 const FILES=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',event=>{event.waitUntil(caches.open(CACHE_NAME).then(cache=>cache.addAll(FILES)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',event=>{event.waitUntil(Promise.all([caches.keys().then(keys=>Promise.all(keys.filter(key=>key.startsWith('aguirre-v11-pwa-shell-')&&key!==CACHE_NAME).map(key=>caches.delete(key)))),self.clients.claim()]))});

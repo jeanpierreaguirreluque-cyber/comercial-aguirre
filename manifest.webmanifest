@@ -1,0 +1,24 @@
+{
+  "name": "Comercial AGUIRRE - Ventas e Inventario",
+  "short_name": "AGUIRRE",
+  "description": "Gestión de ventas e inventario de Comercial AGUIRRE",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#062b61",
+  "theme_color": "#062b61",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
